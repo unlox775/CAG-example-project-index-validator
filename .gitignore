@@ -1,0 +1,6 @@
+# Split-out staging (do not ship)
+split-out-TODO.md
+
+# Python
+__pycache__/
+*.pyc

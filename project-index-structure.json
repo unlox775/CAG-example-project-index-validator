@@ -1,0 +1,14 @@
+{
+  "archive": {
+    "exclude": true,
+    "description": "Scratch and historical material; excluded from project validation."
+  },
+  "example-projects": {
+    "project_depth": 0,
+    "description": "Each direct child folder is a standalone project and must be indexed."
+  },
+  "ops-playbook": {
+    "project_depth": -1,
+    "description": "Treat this directory itself as one standalone project."
+  }
+}
